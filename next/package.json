@@ -1,0 +1,28 @@
+{
+  "name": "@prudra/next",
+  "version": "0.0.0",
+  "private": false,
+  "description": "Prudra Next.js App Router and Pages adapter",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "dependencies": {
+    "@prudra/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "echo 'no tests yet'",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

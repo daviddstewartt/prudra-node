@@ -1,0 +1,17 @@
+
+> @prudra/core@0.1.0 test /home/daviddstewartt/prudra/libraries/packages/core
+> vitest run
+
+
+ RUN  v4.1.3 /home/daviddstewartt/prudra/libraries/packages/core
+
+ ✓ tests/errors.test.ts (7 tests) 53ms
+(node:1002936) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/client.test.ts (15 tests) 324ms
+
+ Test Files  2 passed (2)
+      Tests  22 passed (22)
+   Start at  01:20:38
+   Duration  1.43s (transform 330ms, setup 795ms, import 387ms, tests 376ms, environment 0ms)
+

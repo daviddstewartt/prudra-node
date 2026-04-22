@@ -1,0 +1,18 @@
+
+> @prudra/hono@0.0.0 build /home/daviddstewartt/prudra/libraries/packages/hono
+> tsup src/index.ts --format cjs,esm --dts
+
+CLI Building entry: src/index.ts
+CLI Using tsconfig: tsconfig.json
+CLI tsup v8.5.1
+CLI Target: es2022
+CJS Build start
+ESM Build start
+ESM dist/index.mjs 0 B
+ESM ⚡️ Build success in 64ms
+CJS dist/index.js 758.00 B
+CJS ⚡️ Build success in 65ms
+DTS Build start
+DTS ⚡️ Build success in 3516ms
+DTS dist/index.d.ts  13.00 B
+DTS dist/index.d.mts 13.00 B

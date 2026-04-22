@@ -1,0 +1,16 @@
+
+> @prudra/express@0.1.0 test /home/daviddstewartt/prudra/libraries/packages/express
+> vitest run
+
+
+ RUN  v1.6.1 /home/daviddstewartt/prudra/libraries/packages/express
+
+ ✓ tests/vault.middleware.test.ts  (12 tests) 12ms
+ ✓ tests/payment.middleware.test.ts  (26 tests) 18ms
+ ✓ tests/wallet.middleware.test.ts  (9 tests) 29ms
+
+ Test Files  3 passed (3)
+      Tests  47 passed (47)
+   Start at  00:58:01
+   Duration  505ms (transform 261ms, setup 1ms, collect 376ms, tests 59ms, environment 1ms, prepare 357ms)
+

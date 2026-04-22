@@ -1,0 +1,15 @@
+
+> @prudra/webhooks@0.1.0 test /home/daviddstewartt/prudra/libraries/packages/webhooks
+> vitest run
+
+
+ RUN  v1.6.1 /home/daviddstewartt/prudra/libraries/packages/webhooks
+
+ ✓ tests/verify.test.ts  (19 tests) 17ms
+ ✓ tests/webhook.service.test.ts  (15 tests) 68ms
+
+ Test Files  2 passed (2)
+      Tests  34 passed (34)
+   Start at  01:20:44
+   Duration  980ms (transform 337ms, setup 1ms, collect 373ms, tests 85ms, environment 1ms, prepare 498ms)
+
